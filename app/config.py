@@ -90,6 +90,7 @@ GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 # Minimum delay in seconds between Gemini evaluation requests.
 GEMINI_REQUEST_DELAY = 5
+GEMINI_REQUEST_TIMEOUT = 60_000
 
 
 PROGRAMMING_LANGUAGE_PATTERNS = {
